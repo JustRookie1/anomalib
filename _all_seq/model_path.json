@@ -1,0 +1,22 @@
+{
+  "model_0": {
+    "ckpt_path": "results/Patchcore/v2.0_model_0/latest/weights/lightning/model.ckpt",
+    "data_path": "D:/GMM/output5_4/model_0"
+  },
+  "model_1": {
+    "ckpt_path": "results/Patchcore/v2.0_model_1/latest/weights/lightning/model.ckpt",
+    "data_path": "D:/GMM/output5_4/model_1"
+  },
+  "model_2": {
+    "ckpt_path": "results/Patchcore/v2.0_model_2/latest/weights/lightning/model.ckpt",
+    "data_path": "D:/GMM/output5_4/model_2"
+  },
+  "model_3": {
+    "ckpt_path": "results/Patchcore/v2.0_model_3/latest/weights/lightning/model.ckpt",
+    "data_path": "D:/GMM/output5_4/model_3"
+  },
+  "model_4": {
+    "ckpt_path": "results/Patchcore/v2.0_model_4/latest/weights/lightning/model.ckpt",
+    "data_path": "D:/GMM/output5_4/model_4"
+  }
+}
